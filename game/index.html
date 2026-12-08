@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pocket Five — 5-a-side street soccer</title>
+  <meta name="description" content="Pocket Five is a 5-a-side soccer game: Harbor Reds vs Cobalt Blues, a two-minute match with passing, pressing, shooting and stamina. Play it in the browser with keyboard and mouse.">
+  <meta name="theme-color" content="#0b1020">
+  <style>
+    :root { color-scheme: dark; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: #0b1020;
+      color: #f1f3f5;
+      font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      padding: 16px;
+    }
+    h1 {
+      margin: 0;
+      font-size: 22px;
+      letter-spacing: 0.04em;
+    }
+    h1 span { color: #ffd43b; }
+    #game {
+      display: block;
+      width: min(1280px, 96vw);
+      height: auto;
+      border-radius: 12px;
+      box-shadow: 0 12px 48px rgba(0, 0, 0, 0.55);
+      cursor: pointer;
+      background: #17203a;
+    }
+    p { margin: 0; font-size: 14px; color: #adb5bd; text-align: center; }
+    p b { color: #e9ecef; }
+  </style>
+</head>
+<body>
+  <h1>POCKET <span>FIVE</span> — 5-a-side street soccer</h1>
+  <canvas id="game" width="1280" height="720" aria-label="Pocket Five soccer game"></canvas>
+  <p><b>WASD / arrows</b> move &nbsp;·&nbsp; <b>Space</b> shoot &nbsp;·&nbsp; <b>X</b> or click to pass &nbsp;·&nbsp; <b>Shift</b> sprint &nbsp;·&nbsp; <b>P</b> pause &nbsp;·&nbsp; <b>R</b> restart &nbsp;·&nbsp; <b>M</b> mute</p>
+  <p>Two-minute match · first to the most goals wins · no build step, no network</p>
+  <noscript><p>Pocket Five needs JavaScript to play.</p></noscript>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
